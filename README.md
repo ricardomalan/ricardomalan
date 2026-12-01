@@ -1,39 +1,41 @@
-### Hi 👋🏾
+# Hi, I'm Ricardo 👋🏾
 
-<!--
-**ricardomalan/ricardomalan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
+**Senior Front-end & Mobile Engineer** · Senior Consultant @ [Thoughtworks](https://www.thoughtworks.com)
+📍 São Paulo, Brazil
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ricardomalan&color=red" alt="Ricardo Malan" /> </p>
+I build large-scale web and mobile products with **React, React Native and TypeScript**,
+balancing hands-on delivery with architecture decisions, code quality and business value.
 
-[![Github Badge](https://img.shields.io/badge/-Github-000?style=flat-square&logo=Github&logoColor=white&link=https://github.com/ricardomalan)](https://github.com/ricardomalan)
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/ricardo-malan-jesus-costa-6b1b51143/)](https://www.linkedin.com/in/ricardo-malan-jesus-costa-6b1b51143/)
+> 🇧🇷 Também falo português - fique à vontade para me chamar!
 
-**Don't think I'm a programmer because of a language, I'm because of logic!**
+### 🧭 What I work on
 
-A technology lover since childhood, I always pursued taking courses and learning more and more about this vast 'tech' world, and even after I graduated, I still have to learn more and more, because I understood that we can't stop studying , because at every moment something new appears and it is necessary to follow up.
+- 📱 **Mobile at scale:** React Native ecosystems built on **micro front-ends**, modular architecture and reusable components
+- 🏗️ **Front-end architecture:** state management (Redux Toolkit, Zustand), custom hooks, design systems, performance
+- 🔌 **Front ↔ back integration:** REST, **GraphQL BFFs**, Node.js, Firebase
+- ✅ **Quality & delivery:** Jest, React Testing Library, CI/CD (Jenkins, Fastlane), Docker
+- 💳 **Domains:** fintech, loyalty programs and B2B platforms
 
-🚀 Below some languages, frameworks and libraries I know
+### 💼 Experience
 
-> - JavaScript (ES6)
- >
-> - ReactJs and React Native ⚛️
- >
-> - HMTL5
- >
-> - CSS3
- >
-> - Java
- >
-> - SpringBoot
- >
-> - Kotlin
- > 
+| Company | Role | Highlights |
+|---|---|---|
+| **Thoughtworks** · 2025 - now | Senior Consultant, Mobile | **LATAM Airlines · LATAM Pass** – micro front-end React Native ecosystem: cards, benefits, offers, miles forecasting and financial connections |
+| **Invillia** · 2023 - 2025 | Mobile Engineer | **Cred-System** – React Native apps for Android & iOS used by partners, plus a React internal backoffice |
+| **Invillia** · 2021 - 2023 | Front-end Engineer | **BEES Bank Brasil** – introduced TypeScript to a legacy backoffice, built GraphQL BFFs, unit & integration tests |
+| **Logicalis** · 2020 - 2021 | Software Analyst / Intern | Sole front-end developer on the R&D team · Intern Ambassador |
 
-<br>
+### 🛠️ Stack
 
-<!-- API | MYGITHUB -->
-<p align="center">
-    <img  align="center" src="https://github-readme-stats.vercel.app/api?username=ricardomalan&show_icons=true&custom_title=👨🏿%E2%80%8D💻%20Ricardo%20Malan%27s%20GitHub%20Stats&title_color=FFA500&text_color=FFF&icon_color=FF8C00&bg_color=000&hide_border=false&count_private=true&hide=issues" alt="Meu GitHub stats"/> 
-    <img  align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ricardomalan&custom_title=💻%20Most%20Used%20Languages&title_color=FFA500&text_color=FFF&bg_color=000&hide_border=false&line_height=9&layout=compact" alt="Linguagens de programação mais usadas"/>
-</p>
+[![Stack](https://skillicons.dev/icons?i=react,ts,js,nextjs,graphql,nodejs,redux,styledcomponents,firebase,jest,docker,jenkins,git)](https://skillicons.dev)
+
+### 🎓 Education
+
+- **Applied AI Engineering** (postgrad, in progress) · Coders University
+- **Distributed Software Architecture** (postgrad) · PUC Minas
+- **Systems Analysis & Development** · São Paulo Tech School
+
+### 📫 Let's connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ricardomalanjc-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ricardomalanjc/)
+[![Email](https://img.shields.io/badge/Email-ricardo.droid98%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ricardo.droid98@gmail.com)
